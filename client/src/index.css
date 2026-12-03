@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-lightbg text-navy antialiased dark:bg-navy-900 dark:text-slate-100;
+  font-family: 'Inter', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-2xl px-5 py-3 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand/60 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-primary {
+    @apply btn bg-brand text-white shadow-[0_10px_30px_-10px_rgba(47,91,234,0.7)] hover:-translate-y-0.5 hover:bg-brand-600 hover:shadow-lift;
+  }
+  .btn-outline {
+    @apply btn border border-white/40 bg-white/10 text-white backdrop-blur hover:bg-white/20;
+  }
+  .btn-ghost {
+    @apply btn border border-navy/15 bg-white text-navy hover:border-brand/40 hover:text-brand dark:border-white/15 dark:bg-white/5 dark:text-slate-100;
+  }
+  .card {
+    @apply rounded-3xl bg-white shadow-soft dark:bg-navy-800;
+  }
+  .input {
+    @apply w-full rounded-2xl border border-navy/10 bg-white px-4 py-3 text-sm text-navy outline-none transition placeholder:text-slate-400 focus:border-brand focus:ring-4 focus:ring-brand/15 dark:border-white/10 dark:bg-white/5 dark:text-slate-100;
+  }
+  .auth-input {
+    @apply h-11 w-full rounded-[10px] border border-slate-200 bg-white text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-[#2F5BEA] focus:ring-4 focus:ring-blue-100 disabled:cursor-not-allowed disabled:bg-slate-50 disabled:opacity-70;
+  }
+  .auth-submit {
+    @apply inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-[#2F5BEA] to-[#38BDF8] px-4 text-sm font-semibold text-white shadow-[0_8px_18px_-8px_rgba(47,91,234,0.65)] transition hover:brightness-105 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-200 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-semibold text-navy dark:text-slate-200;
+  }
+}
+
+/* Hormati preferensi pengurangan animasi */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

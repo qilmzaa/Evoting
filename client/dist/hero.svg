@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12265A"/>
+      <stop offset="0.6" stop-color="#0B1B3F"/>
+      <stop offset="1" stop-color="#081431"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F5BEA" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#sky)"/>
+  <!-- garis gedung bergaya silhouette -->
+  <g fill="#0F2350">
+    <rect x="80" y="420" width="320" height="660"/>
+    <rect x="440" y="300" width="260" height="780"/>
+    <rect x="740" y="500" width="300" height="580"/>
+    <rect x="1080" y="240" width="280" height="840"/>
+    <rect x="1400" y="380" width="340" height="700"/>
+    <rect x="1780" y="520" width="140" height="560"/>
+  </g>
+  <g fill="url(#glass)">
+    <rect x="470" y="330" width="60" height="40" rx="4"/>
+    <rect x="560" y="330" width="60" height="40" rx="4"/>
+    <rect x="470" y="410" width="60" height="40" rx="4"/>
+    <rect x="560" y="410" width="60" height="40" rx="4"/>
+    <rect x="1110" y="280" width="60" height="44" rx="4"/>
+    <rect x="1210" y="280" width="60" height="44" rx="4"/>
+    <rect x="1110" y="370" width="60" height="44" rx="4"/>
+    <rect x="1210" y="370" width="60" height="44" rx="4"/>
+    <rect x="1430" y="420" width="70" height="44" rx="4"/>
+    <rect x="1540" y="420" width="70" height="44" rx="4"/>
+    <rect x="1430" y="510" width="70" height="44" rx="4"/>
+    <rect x="1540" y="510" width="70" height="44" rx="4"/>
+    <rect x="120" y="470" width="70" height="44" rx="4"/>
+    <rect x="240" y="470" width="70" height="44" rx="4"/>
+  </g>
+  <!-- overlay gradasi navy -->
+  <rect width="1920" height="1080" fill="#0B1B3F" opacity="0.45"/>
+  <rect width="1920" height="1080" fill="url(#sky)" opacity="0.35"/>
+</svg>
